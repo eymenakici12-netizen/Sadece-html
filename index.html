@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Güçlü HTML Uygulaması</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+margin:0;
+}
+
+header{
+background:black;
+padding:20px;
+font-size:25px;
+}
+
+.container{
+margin-top:40px;
+}
+
+button{
+padding:12px 20px;
+margin:10px;
+border:none;
+border-radius:8px;
+background:#00ffcc;
+cursor:pointer;
+font-size:16px;
+}
+
+button:hover{
+background:#00cc99;
+}
+
+.panel{
+display:none;
+background:#111;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+width:300px;
+margin-left:auto;
+margin-right:auto;
+}
+
+input{
+padding:10px;
+margin:5px;
+border-radius:5px;
+border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🚀 Güçlü HTML Sistem
+</header>
+
+<div class="container">
+
+<h2>Ana Panel</h2>
+
+<button onclick="mesaj()">Mesaj Göster</button>
+<button onclick="adminPanel()">Admin Paneli Aç</button>
+
+<p id="sonuc"></p>
+
+<div class="panel" id="admin">
+
+<h3>Admin Giriş</h3>
+
+<input id="sifre" type="password" placeholder="Şifre">
+
+<br>
+
+<button onclick="giris()">Giriş Yap</button>
+
+<p id="adminsonuc"></p>
+
+</div>
+
+</div>
+
+<script>
+
+function mesaj(){
+document.getElementById("sonuc").innerHTML =
+"⚡ JavaScript başarıyla çalışıyor!";
+}
+
+function adminPanel(){
+document.getElementById("admin").style.display = "block";
+}
+
+function giris(){
+
+var sifre = document.getElementById("sifre").value;
+
+if(sifre == "1234"){
+document.getElementById("adminsonuc").innerHTML =
+"✅ Admin girişi başarılı";
+}
+else{
+document.getElementById("adminsonuc").innerHTML =
+"❌ Şifre yanlış";
+}
+
+}
+
+</script>
+
+</body>
+</html>
